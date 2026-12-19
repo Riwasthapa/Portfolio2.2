@@ -19,9 +19,12 @@ function App() {
         <video autoPlay muted loop playsInline className="background-video">
             <source src="/video/video.mp4" type="video/mp4" />
         </video>
+        <div class="hero-available">
+            <div class="dot">"Open to contribution"</div>
+        </div>
         <div className="hero-content">
             <h1>Riwas Thapa</h1>
-            <p>Developer | AI/ML Enthusiast</p>
+            <p>Developer | AI/ML Enthusiast | Open to Contributions</p>
         </div>
     </section>
 
